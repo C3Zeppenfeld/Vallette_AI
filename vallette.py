@@ -17,7 +17,7 @@ BASE_DIR = Path(__file__).resolve().parent
 DATABASE = BASE_DIR / "vallette_memory.db"
 
 # Number of previous messages to remember
-MEMORY_LIMIT = 20
+MEMORY_LIMIT = 100
 
 
 # ==========================================
